@@ -1,0 +1,12 @@
+package com.example.music.repository;
+
+import com.example.music.entity.Album;
+import com.example.music.entity.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface AlbumRepository extends JpaRepository<Album, Long> {
+    List<Album> findByArtist(User artist);
+}
+
